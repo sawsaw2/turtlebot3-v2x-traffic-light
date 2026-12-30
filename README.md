@@ -4,10 +4,6 @@ Three TurtleBot3 robots cross a 4-way intersection in Gazebo. A central traffic-
 node controls the intersection over an emulated V2X radio and gives priority to an
 emergency vehicle.
 
-[![Demo video: click to play](media/v2x_demo_poster.png)](media/v2x_demo.mp4)
-
-<sub>Click the image for the demo video: top-down visualisation of an offline run of the controller (2× speed), with lamps, robot states and the emergency priority window.</sub>
-
 ## What it does
 
 | Link | Content | Rate |
@@ -29,18 +25,9 @@ If no signal arrives for 1 s, the robot treats it as red (fail-safe).
   road short after a minimum green, gives the emergency road green until the robot reports it is through,
   then resumes the normal cycle
 
-## Results (offline runs, 6 seeds each, 180 s)
+## Demo and results
 
-| | With priority | Without priority |
-|---|---|---|
-| Red-light violations | 0 | 0 |
-| Box conflicts / collisions | 0 / 0 | 0 / 0 |
-| Emergency robot mean wait at the line | 0.1 s | 1.8 s |
-| Other robots mean wait | 3.4 s | 0.8 s |
-| V2X delivery rate / latency | 95 % / 55 ms | 95 % / 55 ms |
-
-Priority almost removes the emergency robot's waiting time, at the cost of longer waits for the others.
-Raw numbers: [`media/results_summary.json`](media/results_summary.json).
+Gazebo demo video and measured results coming soon.
 
 ## Run it
 
