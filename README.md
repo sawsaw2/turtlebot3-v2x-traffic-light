@@ -4,9 +4,9 @@ Three TurtleBot3 robots cross a 4-way intersection in Gazebo. A central traffic-
 node controls the intersection over an emulated V2X radio and gives priority to an
 emergency vehicle.
 
-https://github.com/sawsaw2/turtlebot3-v2x-traffic-light/raw/main/media/v2x_demo.mp4
+[![Demo video: click to play](media/v2x_demo_poster.png)](media/v2x_demo.mp4)
 
-<sub>Top-down visualisation of an offline run of the controller (2× speed): lamps, robot states and the emergency priority window.</sub>
+<sub>Click the image for the demo video: top-down visualisation of an offline run of the controller (2× speed), with lamps, robot states and the emergency priority window.</sub>
 
 ## What it does
 
