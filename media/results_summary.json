@@ -1,0 +1,52 @@
+{
+ "emergency": {
+  "n": 6,
+  "viol": 0,
+  "conf": 0,
+  "coll": 0,
+  "mind": 0.307,
+  "em_wait_per_seed": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.63,
+   0.0
+  ],
+  "em_wait_mean": 0.1,
+  "r3_wait_mean": 2.57,
+  "others_wait_mean": 3.36,
+  "cross_mean": 15,
+  "em_cross": 19,
+  "pre": 21,
+  "deliv": 0.95,
+  "i2v": 0.952,
+  "v2i": 0.949,
+  "lat": 55.1
+ },
+ "noprio": {
+  "n": 6,
+  "viol": 0,
+  "conf": 0,
+  "coll": 0,
+  "mind": 0.301,
+  "em_wait_per_seed": [
+   2.33,
+   0.0,
+   2.23,
+   2.3,
+   2.2,
+   1.53
+  ],
+  "em_wait_mean": 1.77,
+  "r3_wait_mean": 3.89,
+  "others_wait_mean": 0.78,
+  "cross_mean": 16,
+  "em_cross": 17,
+  "pre": 0,
+  "deliv": 0.95,
+  "i2v": 0.951,
+  "v2i": 0.949,
+  "lat": 55.1
+ }
+}
